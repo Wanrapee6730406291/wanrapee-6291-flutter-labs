@@ -328,8 +328,8 @@ Future<void> main() async {
   check('menuAbove(50)', () => menuAbove(50), ['CAKE', 'SANDWICH']);
   check('countItems', () => countItems(['coffee', 'cake', 'coffee', 'tea']),
       {'coffee': 2, 'cake': 1, 'tea': 1});
-  // check('lastOr<int>([], 0)', () => lastOr<int>([], 0), 0);
-  // check('lastOr(["a","b"], "z")', () => lastOr(['a', 'b'], 'z'), 'b');
+  check('lastOr<int>([], 0)', () => lastOr<int>([], 0), 0);
+  check('lastOr(["a","b"], "z")', () => lastOr(['a', 'b'], 'z'), 'b');
 
   print('\nExercise 5 — Error handling');
   check('tryBuy(coffee, 2)', () => tryBuy('coffee', 2), 'OK');
