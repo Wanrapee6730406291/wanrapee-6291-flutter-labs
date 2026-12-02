@@ -1,3 +1,7 @@
+// Problem 2 (Homework): Quote Card with Image
+// วันรพี ไชยคำ
+// 673040629-1
+
 import 'package:flutter/material.dart';
 
 void main() {
